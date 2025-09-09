@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rutu's Makeover - Makeup Parlour</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f6f9;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #d1a3c6;
+            color: #fff;
+            padding: 30px 0;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 2px;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 40px 20px;
+        }
+        .makeup-style {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            width: 220px;
+            text-align: center;
+            padding: 20px 10px;
+        }
+        .makeup-style img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+        .makeup-style h2 {
+            font-size: 1.1em;
+            margin: 0;
+            color: #a34e8e;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Rutu's Makeover</h1>
+        <p>Makeup Parlour - Explore Our Signature Styles</p>
+    </header>
+    <section class="gallery">
+        <!-- Makeup styles -->
+        <!-- Each Book Appointment button opens a new tab with info -->
+        <div class="makeup-style">
+            <p>Enhances your natural beauty with minimal products for a fresh look.</p>
+            <p><strong>Price:</strong> ₹1200</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+    <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="HD Makeup">
+    <h2>HD</h2>
+    <p>High-definition makeup for flawless coverage, perfect for photoshoots.</p>
+    <p><strong>Price:</strong> ₹1800</p>
+    
+    <form action="/book" method="POST">
+        <input type="hidden" name="style" value="HD Makeup">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="text" name="phone" placeholder="Phone Number" required>
+        <button type="submit" class="book-btn">Book Appointment</button>
+    </form>
+</div>
+
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=400&q=80" alt="Matte Makeup">
+            <h2>Matte</h2>
+            <p>Oil-free matte finish, ideal for oily skin and long-lasting wear.</p>
+            <p><strong>Price:</strong> ₹1500</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Dewy Makeup">
+            <h2>Dewy</h2>
+            <p>Glowing, hydrated look for radiant and youthful skin.</p>
+            <p><strong>Price:</strong> ₹1600</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80" alt="Airbrush Makeup">
+            <h2>Airbrush</h2>
+            <p>Lightweight, even coverage using airbrush technique for a flawless finish.</p>
+            <p><strong>Price:</strong> ₹2200</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Shimmery Makeup">
+            <h2>Shimmery</h2>
+            <p>Glitter and shimmer for a glamorous party-ready look.</p>
+            <p><strong>Price:</strong> ₹1700</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1512256044089-1b8c7a7c5a43?auto=format&fit=crop&w=400&q=80" alt="Mineral Makeup">
+            <h2>Mineral</h2>
+            <p>Gentle, natural minerals for sensitive skin and everyday wear.</p>
+            <p><strong>Price:</strong> ₹1300</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1510414696678-2415ad8474aa?auto=format&fit=crop&w=400&q=80" alt="Gothic Makeup">
+            <h2>Gothic</h2>
+            <p>Bold, dramatic look with dark tones and artistic flair.</p>
+            <p><strong>Price:</strong> ₹2000</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=400&q=80" alt="Fantasy Makeup">
+            <h2>Fantasy</h2>
+            <p>Creative, colorful designs for themed events and photoshoots.</p>
+            <p><strong>Price:</strong> ₹2500</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80" alt="Everyday Makeup">
+            <h2>Everyday</h2>
+            <p>Simple, quick makeup for daily wear and office looks.</p>
+            <p><strong>Price:</strong> ₹1000</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="Party Makeup">
+            <h2>Party</h2>
+            <p>Vibrant, bold colors for festive occasions and celebrations.</p>
+            <p><strong>Price:</strong> ₹1800</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" alt="Bridal Makeup">
+            <h2>Bridal</h2>
+            <p>Elegant, long-lasting makeup for your special wedding day.</p>
+            <p><strong>Price:</strong> ₹3500</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Smokey Makeup">
+            <h2>Smokey</h2>
+            <p>Intense, blended eye makeup for a sultry evening look.</p>
+            <p><strong>Price:</strong> ₹1600</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=400&q=80" alt="Cut-Crease Makeup">
+            <h2>Cut-Crease</h2>
+            <p>Defined eye makeup for dramatic and artistic effects.</p>
+            <p><strong>Price:</strong> ₹1700</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Bold Makeup">
+            <h2>Bold</h2>
+            <p>Striking colors and shapes for a statement look.</p>
+            <p><strong>Price:</strong> ₹1500</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80" alt="Monochrome Makeup">
+            <h2>Monochrome</h2>
+            <p>Single-tone makeup for a chic and modern style.</p>
+            <p><strong>Price:</strong> ₹1400</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Indian Makeup">
+            <h2>Indian</h2>
+            <p>Traditional Indian makeup for festive and cultural events.</p>
+            <p><strong>Price:</strong> ₹2000</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1512256044089-1b8c7a7c5a43?auto=format&fit=crop&w=400&q=80" alt="Arabic Makeup">
+            <h2>Arabic</h2>
+            <p>Bold eyes and defined features inspired by Arabic styles.</p>
+            <p><strong>Price:</strong> ₹2100</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1510414696678-2415ad8474aa?auto=format&fit=crop&w=400&q=80" alt="Western Makeup">
+            <h2>Western</h2>
+            <p>Trendy, modern makeup inspired by Western fashion.</p>
+            <p><strong>Price:</strong> ₹1800</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+        <div class="makeup-style">
+            <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=400&q=80" alt="Korean Makeup">
+            <h2>Korean</h2>
+            <p>Soft, dewy finish with natural tones inspired by Korean beauty.</p>
+            <p><strong>Price:</strong> ₹1900</p>
+            <a href="#" class="book-btn">Book Appointment</a>
+        </div>
+    </section>
+    <style>
+        .book-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 18px;
+            background: #a34e8e;
+            color: #fff;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+        .book-btn:hover {
+            background: #d1a3c6;
+        }
+        .makeup-style p {
+            margin: 8px 0 0 0;
+            font-size: 0.95em;
+            color: #444;
+        }
+    </style>
+</body>
+</html>
